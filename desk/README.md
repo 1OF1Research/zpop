@@ -34,6 +34,17 @@ the numbers and show our work.
   coinbases. The full dataset, all twelve day-windows with their
   receipts, is published beside the account, so anyone can re-run the
   count.
+- **How the next node release behaves.** We ran Zebra 7.2.0-beta.1
+  beside 7.1.0 on one small machine — the comparison the release post
+  asked miners and operators to make. Fresh-state testnet sync: the
+  beta reached height 500,000 in 1,601 seconds against 7.1.0's 2,802
+  seconds, and height 1,000,000 in 2,965 seconds against 6,039
+  seconds. On regtest, every block submitted to the beta was
+  accepted, 19 of 19, and the beta is the first of the two that
+  exports the metrics that answer how soon new work follows each
+  block and what became of each submitted block. The full write-up,
+  with the method stated so anyone can re-run it, is published in
+  this repository (verification/zebra-beta-test-2026-11-28/).
 - **What one person can do.** A worked example of a full signed day of
   receipts, and a testnet run where a single individual — not a pool —
   landed a poll ballot, with the attempts and near misses published
