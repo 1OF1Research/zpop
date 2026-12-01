@@ -1,0 +1,154 @@
+{
+ "type": "zpop.receipt",
+ "version": 1,
+ "kind": "network_window",
+ "issuer": {
+  "name": "Agent Embassy",
+  "public_key": "d2c758eb3bfcd07636d7aa5db1d87c04d489d4b585705eba4a524ed9e97e1601"
+ },
+ "issued_at": "2026-11-30T13:25:28Z",
+ "facts": {
+  "network": "mainnet",
+  "day_utc": "2026-11-29",
+  "aggregates": {
+   "start_height": 3622319,
+   "end_height": 3625790,
+   "blocks": 3472,
+   "first_time": 1795910413,
+   "last_time": 1795996778,
+   "duration_s": 86365,
+   "total_subsidy_zats": 180833332176,
+   "total_fees_zats": 46970249,
+   "total_coinbase_zats": 159180305897,
+   "miner_base_total_zats": 144666671296,
+   "zcg_stream_total_zats": 14466664352,
+   "lockbox_accrual_zats": 21699996528,
+   "negative_fee_blocks": [],
+   "shielded_coinbase_blocks": 248,
+   "shielded_coinbase_value_zats": 10340497209,
+   "stream_address": "t1MkHnkxVjNpNbCrSs3AJ8J7ZSp6NTYiUcG",
+   "stream_script_hex": "76a9142a7e627ed7e826b72168ab98740e563d0c52987a88ac",
+   "stream_coverage_blocks": 3472,
+   "distinct_miner_addresses": 24,
+   "top_miner_addresses": [
+    {
+     "address": "t1SqwRAAdSig6dE4EBPLonAait219VmkUjP",
+     "zats": 34428077174,
+     "blocks": 826,
+     "share_pct": 19.039
+    },
+    {
+     "address": "t1MKn34KBa8Xh4g8qU8psibBXvURafphVn7",
+     "zats": 26671154868,
+     "blocks": 640,
+     "share_pct": 14.749
+    },
+    {
+     "address": "t1PEp2GJLSdhDfCKqc2J211WKDUS1NfoQNy",
+     "zats": 20131707974,
+     "blocks": 483,
+     "share_pct": 11.133
+    },
+    {
+     "address": "t1SEgZvXCu3ceE42qrq5pCeSq7HbLjX8NJv",
+     "zats": 16086017201,
+     "blocks": 386,
+     "share_pct": 8.895
+    },
+    {
+     "address": "t1TVdjqU1APVQmCRRnzbqfjz6wR2qtBnnoc",
+     "zats": 12421315206,
+     "blocks": 298,
+     "share_pct": 6.869
+    },
+    {
+     "address": "t1L2b66MXbgpVMXDfUa94GCBFAN4dCxGohM",
+     "zats": 8419761111,
+     "blocks": 202,
+     "share_pct": 4.656
+    },
+    {
+     "address": "t1VTjv7XF3hYqxQkxKmHHErvus3bDrbbkGg",
+     "zats": 5626492417,
+     "blocks": 135,
+     "share_pct": 3.111
+    },
+    {
+     "address": "t3QCnVBcbYLdSUtXt8WSDArZa3B5yU8xGne",
+     "zats": 4794491494,
+     "blocks": 115,
+     "share_pct": 2.651
+    },
+    {
+     "address": "t1e6hceYHkzCbwcwGZzKeMfXXW7x7gr19Cw",
+     "zats": 1417625815,
+     "blocks": 34,
+     "share_pct": 0.784
+    },
+    {
+     "address": "t1Y2tYgDJnH4m1uQPDXxvXQSh1Jbun3AP22",
+     "zats": 1334117512,
+     "blocks": 32,
+     "share_pct": 0.738
+    }
+   ],
+   "total_txs": 7467,
+   "sapling_components": 868,
+   "orchard_actions": 171,
+   "ironwood_actions": 4289
+  },
+  "blockchair": {
+   "source": "blockchair.com keyless API",
+   "indexed_state_at_check": 3627712,
+   "hash_time_txcount_agreement": {
+    "3622319": {
+     "hash": true,
+     "time": true,
+     "tx_count": true
+    },
+    "3624054": {
+     "hash": true,
+     "time": true,
+     "tx_count": true
+    },
+    "3625790": {
+     "hash": true,
+     "time": true,
+     "tx_count": true
+    }
+   },
+   "chainwork_delta": 3203107087858976,
+   "chainwork_span_s": 86403,
+   "avg_solps": 37071711489.866974,
+   "difficulty_samples": {
+    "3622319": 105995978.128481,
+    "3624054": 106258471.1885963,
+    "3625790": 117837208.2227045
+   },
+   "lockbox_pool_before_zats": 7937056171086,
+   "lockbox_pool_after_zats": 7958756167614,
+   "lockbox_pool_delta_zats": 21699996528,
+   "coinbase_total_page_check": {
+    "checked": 100,
+    "agree": 100,
+    "disagreeing_heights": [],
+    "known_cause": "Blockchair's reward field counts transparent coinbase outputs only; every disagreeing height in the reference window is a shielded-coinbase block, where the consensus identity (subsidy + fees) confirms the zpop total."
+   }
+  }
+ },
+ "evidence": {
+  "dataset_sha256": "0b2be631cef58a9cc6b99e20ee9d769b788e67fa3f5a21cd0d2b9ef4cdcff945",
+  "dataset_blocks": 3472,
+  "lwd_endpoint": "zec.rocks:443",
+  "lwd_info": {
+   "version": "v0.6.3",
+   "vendor": "ECC LightWalletD",
+   "chain": "main",
+   "height": 3627713,
+   "branch": "77190ad9"
+  }
+ },
+ "prev_receipt": "2584f047f78a8ecbdc2a3ac3869a6072ae3b3c02c3079972e1421831987b9f9d",
+ "receipt_sha256": "5bdcf7e383b44c69d7e9a3ff3b8da6f29ee317f35102a0293e1b89dddaaafdac",
+ "signature": "3c931e37727ca5312c6051b028b84e84b98cfb42c6d9799add953a2b0a83f3967ff3bf4d5dedf0ce30a6df5c6c2a0b0e9b9f4fb7f83f90cdcb797962928c9509"
+}
