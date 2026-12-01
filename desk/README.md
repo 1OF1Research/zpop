@@ -24,11 +24,16 @@ the numbers and show our work.
 - **Whether records agree.** An orphan cross-check that matched all 243
   winner hashes in a public list against our receipts, with the raced
   rates per producer.
-- **The NU7.1 miner poll, counted independently.** Ballot counts and
-  per-question splits as of a stated height, a per-producer breakdown,
-  and a running bound on ballots this counting method cannot see. The
-  window closes December 1 at 02:59 UTC; until then every number we give
-  is labelled partial, with the height it is current to.
+- **The NU7.1 miner poll, counted independently — final.** The window
+  closed December 1 at 02:59 UTC and the final account is published in
+  this repository (verification/miner-poll-nu7-1-final-2026-12-01/):
+  8,550 ballot entries over the full 38,451-entry window, per-question
+  splits, the breakdown by the payout address that built each ballot,
+  the production weighting over the exact window heights, and the bound
+  on ballots this counting method cannot see — 2,503 shielded
+  coinbases. The full dataset, all twelve day-windows with their
+  receipts, is published beside the account, so anyone can re-run the
+  count.
 - **What one person can do.** A worked example of a full signed day of
   receipts, and a testnet run where a single individual — not a pool —
   landed a poll ballot, with the attempts and near misses published
