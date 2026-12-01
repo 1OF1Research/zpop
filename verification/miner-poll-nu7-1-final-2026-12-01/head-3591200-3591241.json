@@ -1,0 +1,1522 @@
+{
+ "meta": {
+  "lwd_info": {
+   "version": "v0.6.2",
+   "vendor": "ECC LightWalletD",
+   "chain": "main",
+   "height": 3604344,
+   "branch": "77190ad9"
+  },
+  "lwd_endpoint": "zec.rocks:443",
+  "sources": [
+   "lightwalletd (ECC LightWalletD)"
+  ],
+  "built_by": "zpop window (head segment)",
+  "note": "Head segment of the NU7.1 miner-poll window: heights 3591200..3591241, the 42 entries preceding the first built day-window (window-2026-11-20 starts at 3591242). Built 2026-11-23 with the identical code path as the day windows (zpop.window.facts_from_compact / aggregates_from_facts over compact blocks from the zec.rocks lightwalletd), so the Dec 1 final account can state production weighting and the invisible-ballot bound over the exact window heights."
+ },
+ "aggregates": {
+  "start_height": 3591200,
+  "end_height": 3591241,
+  "blocks": 42,
+  "first_time": 1795131707,
+  "last_time": 1795132728,
+  "duration_s": 1021,
+  "total_subsidy_zats": 2187499986,
+  "total_fees_zats": 461120,
+  "total_coinbase_zats": 1925461148,
+  "miner_base_total_zats": 1750000056,
+  "zcg_stream_total_zats": 174999972,
+  "lockbox_accrual_zats": 262499958,
+  "negative_fee_blocks": [],
+  "shielded_coinbase_blocks": 1,
+  "shielded_coinbase_value_zats": 41694668,
+  "stream_address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow",
+  "stream_script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+  "stream_coverage_blocks": 42,
+  "distinct_miner_addresses": 9,
+  "top_miner_addresses": [
+   {
+    "address": "t1TVdjqU1APVQmCRRnzbqfjz6wR2qtBnnoc",
+    "zats": 375217812,
+    "blocks": 9,
+    "share_pct": 17.153
+   },
+   {
+    "address": "t1SqwRAAdSig6dE4EBPLonAait219VmkUjP",
+    "zats": 375112492,
+    "blocks": 9,
+    "share_pct": 17.148
+   },
+   {
+    "address": "t1MKn34KBa8Xh4g8qU8psibBXvURafphVn7",
+    "zats": 250020008,
+    "blocks": 6,
+    "share_pct": 11.429
+   },
+   {
+    "address": "t1PEp2GJLSdhDfCKqc2J211WKDUS1NfoQNy",
+    "zats": 250016008,
+    "blocks": 6,
+    "share_pct": 11.429
+   },
+   {
+    "address": "t1VTjv7XF3hYqxQkxKmHHErvus3bDrbbkGg",
+    "zats": 125032004,
+    "blocks": 3,
+    "share_pct": 5.716
+   },
+   {
+    "address": "t1L2b66MXbgpVMXDfUa94GCBFAN4dCxGohM",
+    "zats": 125028844,
+    "blocks": 3,
+    "share_pct": 5.716
+   },
+   {
+    "address": "t1SEgZvXCu3ceE42qrq5pCeSq7HbLjX8NJv",
+    "zats": 125000004,
+    "blocks": 3,
+    "share_pct": 5.714
+   },
+   {
+    "address": "t1e6hceYHkzCbwcwGZzKeMfXXW7x7gr19Cw",
+    "zats": 41672668,
+    "blocks": 1,
+    "share_pct": 1.905
+   },
+   {
+    "address": "t1Na7ykQ6vE4CbxBPuUDUQx5n6aEWXu1VQq",
+    "zats": 41666668,
+    "blocks": 1,
+    "share_pct": 1.905
+   }
+  ],
+  "total_txs": 92,
+  "sapling_components": 7,
+  "orchard_actions": 0,
+  "ironwood_actions": 39
+ },
+ "blocks": [
+  {
+   "height": 3591200,
+   "hash": "0000000000fb229928991075fd78765421b7352b39d472828ac4175bf6089226",
+   "time": 1795131707,
+   "tx_count": 2,
+   "coinbase_outputs": [
+    {
+     "value": 41678668,
+     "script_hex": "76a91469898d9995006fe60d9362e1459b55da165c64cf88ac",
+     "kind": "p2pkh",
+     "address": "t1TVdjqU1APVQmCRRnzbqfjz6wR2qtBnnoc"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45845334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 12000,
+   "sapling_components": 2,
+   "orchard_actions": 0,
+   "ironwood_actions": 4,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591201,
+   "hash": "000000000110b443642f48a583c3c478472160a944acc70095d90e233d511607",
+   "time": 1795131708,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a91469898d9995006fe60d9362e1459b55da165c64cf88ac",
+     "kind": "p2pkh",
+     "address": "t1TVdjqU1APVQmCRRnzbqfjz6wR2qtBnnoc"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591202,
+   "hash": "00000000001dbe0482d48202f1ce20a4c7ee33670a9f8a9ae0f7ac03721f388c",
+   "time": 1795131734,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a9143adb65035f409626fbdbd188443a88fb72aef38688ac",
+     "kind": "p2pkh",
+     "address": "t1PEp2GJLSdhDfCKqc2J211WKDUS1NfoQNy"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591203,
+   "hash": "0000000000a9a0cf1cc8998e643409c0cd751a514eb48b495f2859347bfd4f41",
+   "time": 1795131759,
+   "tx_count": 3,
+   "coinbase_outputs": [
+    {
+     "value": 41676668,
+     "script_hex": "76a91469898d9995006fe60d9362e1459b55da165c64cf88ac",
+     "kind": "p2pkh",
+     "address": "t1TVdjqU1APVQmCRRnzbqfjz6wR2qtBnnoc"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45843334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 10000,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591204,
+   "hash": "0000000000583ceee5998359a46ebd1d473dfd83d1ac87610133c4569d54c367",
+   "time": 1795131768,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a91417a33a9bb0583ef52944aaf5591cc1740511af8188ac",
+     "kind": "p2pkh",
+     "address": "t1L2b66MXbgpVMXDfUa94GCBFAN4dCxGohM"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591205,
+   "hash": "000000000003a2de3d8d39ab7c49bc4eae232ea90bb3d70a8d0861e20c4dd1d2",
+   "time": 1795131798,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a9143adb65035f409626fbdbd188443a88fb72aef38688ac",
+     "kind": "p2pkh",
+     "address": "t1PEp2GJLSdhDfCKqc2J211WKDUS1NfoQNy"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591206,
+   "hash": "0000000000219f3740f4f645d507186d8ab830dbf4122e81ae09b3b982f04d8d",
+   "time": 1795131807,
+   "tx_count": 4,
+   "coinbase_outputs": [
+    {
+     "value": 41748668,
+     "script_hex": "76a91469898d9995006fe60d9362e1459b55da165c64cf88ac",
+     "kind": "p2pkh",
+     "address": "t1TVdjqU1APVQmCRRnzbqfjz6wR2qtBnnoc"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45915334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 82000,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 2,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591207,
+   "hash": "000000000120aba604184f81ca7f4846d9994b877e1384b513a0c7405262a3d9",
+   "time": 1795131811,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a9145bbd8cad40c669b9ef2a5b7b2fbedbe9f74d7bea88ac",
+     "kind": "p2pkh",
+     "address": "t1SEgZvXCu3ceE42qrq5pCeSq7HbLjX8NJv"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591208,
+   "hash": "000000000107145fd5093fe3679de49d9b692fec676fe84212090805509bb05d",
+   "time": 1795131818,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a91425db9091e9786867e536f70089a5102523ab1d6a88ac",
+     "kind": "p2pkh",
+     "address": "t1MKn34KBa8Xh4g8qU8psibBXvURafphVn7"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591209,
+   "hash": "00000000004aeeca0cfadf40fed796eaab6b3d4be3ec7db7ff1e1ea542e5cb5c",
+   "time": 1795131824,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a9143adb65035f409626fbdbd188443a88fb72aef38688ac",
+     "kind": "p2pkh",
+     "address": "t1PEp2GJLSdhDfCKqc2J211WKDUS1NfoQNy"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591210,
+   "hash": "0000000000a360e267dcb537dcccc6e063fed1c571efb8a279656d6ecd00bc4e",
+   "time": 1795131871,
+   "tx_count": 3,
+   "coinbase_outputs": [
+    {
+     "value": 41695508,
+     "script_hex": "76a91417a33a9bb0583ef52944aaf5591cc1740511af8188ac",
+     "kind": "p2pkh",
+     "address": "t1L2b66MXbgpVMXDfUa94GCBFAN4dCxGohM"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45862174,
+   "subsidy_zats": 52083333,
+   "fees_zats": 28840,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591211,
+   "hash": "00000000009c225ac0ff67442f112f8b191d145194fefc08b274959065c14516",
+   "time": 1795131891,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a914626880df2ad8f35605e17dc8d2c18647d95cc42488ac",
+     "kind": "p2pkh",
+     "address": "t1SqwRAAdSig6dE4EBPLonAait219VmkUjP"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591212,
+   "hash": "000000000056f052a77582f95a8232e21fe1f1d2baa808cf0d3bee4b9e4f02ad",
+   "time": 1795131897,
+   "tx_count": 4,
+   "coinbase_outputs": [
+    {
+     "value": 41684268,
+     "script_hex": "76a914626880df2ad8f35605e17dc8d2c18647d95cc42488ac",
+     "kind": "p2pkh",
+     "address": "t1SqwRAAdSig6dE4EBPLonAait219VmkUjP"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45850934,
+   "subsidy_zats": 52083333,
+   "fees_zats": 17600,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 5,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591213,
+   "hash": "00000000009cab0bec3a79c356c58ffeec950068aa74fa00018d1b006b547d32",
+   "time": 1795132006,
+   "tx_count": 5,
+   "coinbase_outputs": [
+    {
+     "value": 41693188,
+     "script_hex": "76a91469898d9995006fe60d9362e1459b55da165c64cf88ac",
+     "kind": "p2pkh",
+     "address": "t1TVdjqU1APVQmCRRnzbqfjz6wR2qtBnnoc"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45859854,
+   "subsidy_zats": 52083333,
+   "fees_zats": 26520,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 4,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591214,
+   "hash": "0000000000e631c94fe7b859a8ef133fceea3cf28a1631f6cc1b28dbe5cf3347",
+   "time": 1795132014,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a9145bbd8cad40c669b9ef2a5b7b2fbedbe9f74d7bea88ac",
+     "kind": "p2pkh",
+     "address": "t1SEgZvXCu3ceE42qrq5pCeSq7HbLjX8NJv"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591215,
+   "hash": "0000000000673c5d0512ecd1391ad315c5f9986c233e12546bb7e1907fbcdd9a",
+   "time": 1795132067,
+   "tx_count": 3,
+   "coinbase_outputs": [
+    {
+     "value": 41676668,
+     "script_hex": "76a91425db9091e9786867e536f70089a5102523ab1d6a88ac",
+     "kind": "p2pkh",
+     "address": "t1MKn34KBa8Xh4g8qU8psibBXvURafphVn7"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45843334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 10000,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 2,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591216,
+   "hash": "00000000004771bc4a47dd0a18e0dd17f71dd3e6c06866bcd98bd0a616e3d297",
+   "time": 1795132072,
+   "tx_count": 2,
+   "coinbase_outputs": [
+    {
+     "value": 41676668,
+     "script_hex": "76a9147f1e2114da3144e792f51003fd580c96c0d77ce288ac",
+     "kind": "p2pkh",
+     "address": "t1VTjv7XF3hYqxQkxKmHHErvus3bDrbbkGg"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45843334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 10000,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591217,
+   "hash": "00000000008889b8a24f3b60b52d5a3392673bd5c600ce356f195d89427e7dc8",
+   "time": 1795132181,
+   "tx_count": 5,
+   "coinbase_outputs": [
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45861334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 28000,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 6,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 3
+   },
+   "coinbase_has_shielded": true,
+   "coinbase_shielded_received_zats": 41694668
+  },
+  {
+   "height": 3591218,
+   "hash": "000000000064b28e39fc1126480d1d3a2a15466037c9d88c5715f48c9329f748",
+   "time": 1795132185,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a914626880df2ad8f35605e17dc8d2c18647d95cc42488ac",
+     "kind": "p2pkh",
+     "address": "t1SqwRAAdSig6dE4EBPLonAait219VmkUjP"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591219,
+   "hash": "00000000000263d71616689fed8fdeb1e6a3033aa2d5ce969dad633fca2765a8",
+   "time": 1795132189,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a914626880df2ad8f35605e17dc8d2c18647d95cc42488ac",
+     "kind": "p2pkh",
+     "address": "t1SqwRAAdSig6dE4EBPLonAait219VmkUjP"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591220,
+   "hash": "0000000000c6295f3933937f82344430f3c2c07149dea8a20eb35246c3473882",
+   "time": 1795132193,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a91425db9091e9786867e536f70089a5102523ab1d6a88ac",
+     "kind": "p2pkh",
+     "address": "t1MKn34KBa8Xh4g8qU8psibBXvURafphVn7"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591221,
+   "hash": "00000000012ff67100cfa932e229d3364d0de92f8cfe5bfd27a19c2a605259fd",
+   "time": 1795132200,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a91425db9091e9786867e536f70089a5102523ab1d6a88ac",
+     "kind": "p2pkh",
+     "address": "t1MKn34KBa8Xh4g8qU8psibBXvURafphVn7"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591222,
+   "hash": "000000000016792007d4834fce4abcac7e910013021967bc3f9be48af4ddfa8c",
+   "time": 1795132217,
+   "tx_count": 6,
+   "coinbase_outputs": [
+    {
+     "value": 41719548,
+     "script_hex": "76a914626880df2ad8f35605e17dc8d2c18647d95cc42488ac",
+     "kind": "p2pkh",
+     "address": "t1SqwRAAdSig6dE4EBPLonAait219VmkUjP"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45886214,
+   "subsidy_zats": 52083333,
+   "fees_zats": 52880,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 2,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591223,
+   "hash": "00000000003f2d43a14bfbf4c3b01be1bedfd4af0c211f9337b6d2c224bf408e",
+   "time": 1795132226,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a91469898d9995006fe60d9362e1459b55da165c64cf88ac",
+     "kind": "p2pkh",
+     "address": "t1TVdjqU1APVQmCRRnzbqfjz6wR2qtBnnoc"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591224,
+   "hash": "00000000007551406a003b929535ca7b4d4a7c0bd8f27cfe3d616ff85a0ba962",
+   "time": 1795132286,
+   "tx_count": 3,
+   "coinbase_outputs": [
+    {
+     "value": 41682668,
+     "script_hex": "76a9143adb65035f409626fbdbd188443a88fb72aef38688ac",
+     "kind": "p2pkh",
+     "address": "t1PEp2GJLSdhDfCKqc2J211WKDUS1NfoQNy"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45849334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 16000,
+   "sapling_components": 2,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591225,
+   "hash": "0000000000840c53a83451c62bb1bb47700b622485f8c4df82aeee9956aa85b9",
+   "time": 1795132303,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a9143adb65035f409626fbdbd188443a88fb72aef38688ac",
+     "kind": "p2pkh",
+     "address": "t1PEp2GJLSdhDfCKqc2J211WKDUS1NfoQNy"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591226,
+   "hash": "0000000000b0163f18735bdbfc7083e7e482a8b4c4d92a71260a92fb8afe2fbe",
+   "time": 1795132311,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a9143adb65035f409626fbdbd188443a88fb72aef38688ac",
+     "kind": "p2pkh",
+     "address": "t1PEp2GJLSdhDfCKqc2J211WKDUS1NfoQNy"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591227,
+   "hash": "0000000000b417e4a6c08269dcbbbc0d73db1278a9da98fdfe137879c4364d7f",
+   "time": 1795132322,
+   "tx_count": 2,
+   "coinbase_outputs": [
+    {
+     "value": 41670668,
+     "script_hex": "76a914626880df2ad8f35605e17dc8d2c18647d95cc42488ac",
+     "kind": "p2pkh",
+     "address": "t1SqwRAAdSig6dE4EBPLonAait219VmkUjP"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45837334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 4000,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591228,
+   "hash": "00000000010c4768f2218f6c05d991f38ce25ffa5638f3577513ac28dffefe78",
+   "time": 1795132334,
+   "tx_count": 2,
+   "coinbase_outputs": [
+    {
+     "value": 41672668,
+     "script_hex": "76a914dddc9aee538e34e372ec4709f859401715164f4a88ac",
+     "kind": "p2pkh",
+     "address": "t1e6hceYHkzCbwcwGZzKeMfXXW7x7gr19Cw"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45839334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 6000,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 1,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591229,
+   "hash": "000000000098cdc5e9cd5bdfd35e630226a97858ffe3bc81f7d07b152bd650cb",
+   "time": 1795132384,
+   "tx_count": 3,
+   "coinbase_outputs": [
+    {
+     "value": 41686668,
+     "script_hex": "76a91469898d9995006fe60d9362e1459b55da165c64cf88ac",
+     "kind": "p2pkh",
+     "address": "t1TVdjqU1APVQmCRRnzbqfjz6wR2qtBnnoc"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45853334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 20000,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 4,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591230,
+   "hash": "00000000012c2929af37d10f2861b47a401597535e035abc30c2bcd6742802de",
+   "time": 1795132395,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a914626880df2ad8f35605e17dc8d2c18647d95cc42488ac",
+     "kind": "p2pkh",
+     "address": "t1SqwRAAdSig6dE4EBPLonAait219VmkUjP"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591231,
+   "hash": "00000000012cdb3600c491bcd0b5684388edbecb4bc7cf7f0f1c8a942103aff8",
+   "time": 1795132435,
+   "tx_count": 5,
+   "coinbase_outputs": [
+    {
+     "value": 41704668,
+     "script_hex": "76a91469898d9995006fe60d9362e1459b55da165c64cf88ac",
+     "kind": "p2pkh",
+     "address": "t1TVdjqU1APVQmCRRnzbqfjz6wR2qtBnnoc"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45871334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 38000,
+   "sapling_components": 3,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591232,
+   "hash": "000000000079eba4eb06a5b2c5c8fd507a8459134f2b955e488e8694d431a912",
+   "time": 1795132522,
+   "tx_count": 5,
+   "coinbase_outputs": [
+    {
+     "value": 41695948,
+     "script_hex": "76a91469898d9995006fe60d9362e1459b55da165c64cf88ac",
+     "kind": "p2pkh",
+     "address": "t1TVdjqU1APVQmCRRnzbqfjz6wR2qtBnnoc"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45862614,
+   "subsidy_zats": 52083333,
+   "fees_zats": 29280,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 4,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591233,
+   "hash": "000000000026a178823a8690c5af89bb7bc4681ec9e99a593a1d7d9c97e59e2c",
+   "time": 1795132570,
+   "tx_count": 2,
+   "coinbase_outputs": [
+    {
+     "value": 41670668,
+     "script_hex": "76a914626880df2ad8f35605e17dc8d2c18647d95cc42488ac",
+     "kind": "p2pkh",
+     "address": "t1SqwRAAdSig6dE4EBPLonAait219VmkUjP"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45837334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 4000,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591234,
+   "hash": "0000000000d721f5a596c0439797477499c3e7a204ae4be33b1349cf39510694",
+   "time": 1795132577,
+   "tx_count": 2,
+   "coinbase_outputs": [
+    {
+     "value": 41672668,
+     "script_hex": "76a9147f1e2114da3144e792f51003fd580c96c0d77ce288ac",
+     "kind": "p2pkh",
+     "address": "t1VTjv7XF3hYqxQkxKmHHErvus3bDrbbkGg"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45839334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 6000,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591235,
+   "hash": "000000000023923068feed75e9eee35d14d452277c836422e601af9d43ce2c8a",
+   "time": 1795132580,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a91425db9091e9786867e536f70089a5102523ab1d6a88ac",
+     "kind": "p2pkh",
+     "address": "t1MKn34KBa8Xh4g8qU8psibBXvURafphVn7"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591236,
+   "hash": "0000000000a2e9205e616e6c85fc1c7c2da3d42a7a4c7cb0d1049dd2d6c5ba3b",
+   "time": 1795132606,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a9145bbd8cad40c669b9ef2a5b7b2fbedbe9f74d7bea88ac",
+     "kind": "p2pkh",
+     "address": "t1SEgZvXCu3ceE42qrq5pCeSq7HbLjX8NJv"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591237,
+   "hash": "0000000000761bc9c04ec02957c1c6e3310f3ca5e1bbaad4a9313987abe0671a",
+   "time": 1795132607,
+   "tx_count": 4,
+   "coinbase_outputs": [
+    {
+     "value": 41700668,
+     "script_hex": "76a914626880df2ad8f35605e17dc8d2c18647d95cc42488ac",
+     "kind": "p2pkh",
+     "address": "t1SqwRAAdSig6dE4EBPLonAait219VmkUjP"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45867334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 34000,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 2,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591238,
+   "hash": "000000000079e6cf71e519ce7ba267fb3e587f6cb0530882c2fbeec5c1ce6304",
+   "time": 1795132683,
+   "tx_count": 3,
+   "coinbase_outputs": [
+    {
+     "value": 41676668,
+     "script_hex": "76a91425db9091e9786867e536f70089a5102523ab1d6a88ac",
+     "kind": "p2pkh",
+     "address": "t1MKn34KBa8Xh4g8qU8psibBXvURafphVn7"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45843334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 10000,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 2,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591239,
+   "hash": "00000000012d7c0f0a6ed5b7f12278a1bcfced044c6d90287cc176346a1ef014",
+   "time": 1795132707,
+   "tx_count": 3,
+   "coinbase_outputs": [
+    {
+     "value": 41682668,
+     "script_hex": "76a9147f1e2114da3144e792f51003fd580c96c0d77ce288ac",
+     "kind": "p2pkh",
+     "address": "t1VTjv7XF3hYqxQkxKmHHErvus3bDrbbkGg"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45849334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 16000,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 1,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591240,
+   "hash": "0000000001059abc5b8d35b3564df8979419020cfd4f742d58cfec22c68c573d",
+   "time": 1795132711,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a91417a33a9bb0583ef52944aaf5591cc1740511af8188ac",
+     "kind": "p2pkh",
+     "address": "t1L2b66MXbgpVMXDfUa94GCBFAN4dCxGohM"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  },
+  {
+   "height": 3591241,
+   "hash": "000000000061485f01ca68e2851a68fb68fdc33a35b66831ba730c34a8dd0bc4",
+   "time": 1795132728,
+   "tx_count": 1,
+   "coinbase_outputs": [
+    {
+     "value": 41666668,
+     "script_hex": "76a914338a2958d6a6ca4a42ba552c720c9687ef8abf1888ac",
+     "kind": "p2pkh",
+     "address": "t1Na7ykQ6vE4CbxBPuUDUQx5n6aEWXu1VQq"
+    },
+    {
+     "value": 4166666,
+     "script_hex": "a914c20cd5bdf7964ca61764db66bc2531b1792a084d87",
+     "kind": "p2sh",
+     "address": "t3cFfPt1Bcvgez9ZbMBFWeZsskxTkPzGCow"
+    }
+   ],
+   "coinbase_total": 45833334,
+   "subsidy_zats": 52083333,
+   "fees_zats": 0,
+   "sapling_components": 0,
+   "orchard_actions": 0,
+   "ironwood_actions": 0,
+   "coinbase_shielded": {
+    "sapling_spends": 0,
+    "sapling_outputs": 0,
+    "orchard_actions": 0,
+    "ironwood_actions": 0
+   },
+   "coinbase_has_shielded": false,
+   "coinbase_shielded_received_zats": 0
+  }
+ ]
+}
