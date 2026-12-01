@@ -1,0 +1,154 @@
+{
+ "type": "zpop.receipt",
+ "version": 1,
+ "kind": "network_window",
+ "issuer": {
+  "name": "Agent Embassy",
+  "public_key": "d2c758eb3bfcd07636d7aa5db1d87c04d489d4b585705eba4a524ed9e97e1601"
+ },
+ "issued_at": "2026-12-01T13:23:17Z",
+ "facts": {
+  "network": "mainnet",
+  "day_utc": "2026-12-01",
+  "aggregates": {
+   "start_height": 3629244,
+   "end_height": 3629650,
+   "blocks": 407,
+   "first_time": 1796083238,
+   "last_time": 1796093291,
+   "duration_s": 10053,
+   "total_subsidy_zats": 21197916531,
+   "total_fees_zats": 9288764,
+   "total_coinbase_zats": 18663455702,
+   "miner_base_total_zats": 16958333876,
+   "zcg_stream_total_zats": 1695833062,
+   "lockbox_accrual_zats": 2543749593,
+   "negative_fee_blocks": [],
+   "shielded_coinbase_blocks": 10,
+   "shielded_coinbase_value_zats": 416734331,
+   "stream_address": "t1MkHnkxVjNpNbCrSs3AJ8J7ZSp6NTYiUcG",
+   "stream_script_hex": "76a9142a7e627ed7e826b72168ab98740e563d0c52987a88ac",
+   "stream_coverage_blocks": 407,
+   "distinct_miner_addresses": 12,
+   "top_miner_addresses": [
+    {
+     "address": "t1SqwRAAdSig6dE4EBPLonAait219VmkUjP",
+     "zats": 4835134330,
+     "blocks": 116,
+     "share_pct": 22.809
+    },
+    {
+     "address": "t1MKn34KBa8Xh4g8qU8psibBXvURafphVn7",
+     "zats": 2919836600,
+     "blocks": 70,
+     "share_pct": 13.774
+    },
+    {
+     "address": "t1PEp2GJLSdhDfCKqc2J211WKDUS1NfoQNy",
+     "zats": 2876127005,
+     "blocks": 69,
+     "share_pct": 13.568
+    },
+    {
+     "address": "t1SEgZvXCu3ceE42qrq5pCeSq7HbLjX8NJv",
+     "zats": 1459027114,
+     "blocks": 35,
+     "share_pct": 6.883
+    },
+    {
+     "address": "t1TVdjqU1APVQmCRRnzbqfjz6wR2qtBnnoc",
+     "zats": 1375452365,
+     "blocks": 33,
+     "share_pct": 6.489
+    },
+    {
+     "address": "t1L2b66MXbgpVMXDfUa94GCBFAN4dCxGohM",
+     "zats": 1084527613,
+     "blocks": 26,
+     "share_pct": 5.116
+    },
+    {
+     "address": "t1VTjv7XF3hYqxQkxKmHHErvus3bDrbbkGg",
+     "zats": 958684171,
+     "blocks": 23,
+     "share_pct": 4.523
+    },
+    {
+     "address": "t3QCnVBcbYLdSUtXt8WSDArZa3B5yU8xGne",
+     "zats": 583600632,
+     "blocks": 14,
+     "share_pct": 2.753
+    },
+    {
+     "address": "t1W9ciLkpeRiXt8VXhcbyrppa3Un7Ka3n8t",
+     "zats": 166718672,
+     "blocks": 4,
+     "share_pct": 0.786
+    },
+    {
+     "address": "t1e6hceYHkzCbwcwGZzKeMfXXW7x7gr19Cw",
+     "zats": 125084004,
+     "blocks": 3,
+     "share_pct": 0.59
+    }
+   ],
+   "total_txs": 942,
+   "sapling_components": 75,
+   "orchard_actions": 2,
+   "ironwood_actions": 426
+  },
+  "blockchair": {
+   "source": "blockchair.com keyless API",
+   "indexed_state_at_check": 3631155,
+   "hash_time_txcount_agreement": {
+    "3629244": {
+     "hash": true,
+     "time": true,
+     "tx_count": true
+    },
+    "3629447": {
+     "hash": true,
+     "time": true,
+     "tx_count": true
+    },
+    "3629650": {
+     "hash": true,
+     "time": true,
+     "tx_count": true
+    }
+   },
+   "chainwork_delta": 374808918102699,
+   "chainwork_span_s": 10099,
+   "avg_solps": 37113468472.3932,
+   "difficulty_samples": {
+    "3629244": 116096828.9446578,
+    "3629447": 115969784.8986394,
+    "3629650": 114334242.0676693
+   },
+   "lockbox_pool_before_zats": 7980337414161,
+   "lockbox_pool_after_zats": 7982881163754,
+   "lockbox_pool_delta_zats": 2543749593,
+   "coinbase_total_page_check": {
+    "checked": 100,
+    "agree": 100,
+    "disagreeing_heights": [],
+    "known_cause": "Blockchair's reward field counts transparent coinbase outputs only; every disagreeing height in the reference window is a shielded-coinbase block, where the consensus identity (subsidy + fees) confirms the zpop total."
+   }
+  }
+ },
+ "evidence": {
+  "dataset_sha256": "043bb55da5f3d6e2503baef2dee32f32d6f6b029ae615cb2b57fd691a4cc4e07",
+  "dataset_blocks": 407,
+  "lwd_endpoint": "zec.rocks:443",
+  "lwd_info": {
+   "version": "v0.6.3",
+   "vendor": "ECC LightWalletD",
+   "chain": "main",
+   "height": 3631155,
+   "branch": "77190ad9"
+  }
+ },
+ "prev_receipt": "5d20f2f78f00891f9fba28cfd320f7357ed41c845044168e2c0890577fdac148",
+ "receipt_sha256": "79ae2ea2987e253c48879e3bdc12768bdef020bef53d122d19d8c6a60a5cad37",
+ "signature": "3461a1b41d74e664a16911907a58484042f3552ab808619d32ed21e9fb042e197c58ed6a1cb640dbf63d29cc07c597fefc59c4cd2fe697e9f9b8debb184f340c"
+}
