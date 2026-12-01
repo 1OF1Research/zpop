@@ -1,0 +1,12 @@
+{
+ "probe_height": 5,
+ "block_hash": "0e0310f64f774d030a19123f820f08909091caa47499d82ddeb0b810513cc750",
+ "submitblock_outcomes_before": {},
+ "submitblock_seconds": 0.002012968063354492,
+ "submitblock_response": {
+  "jsonrpc": "2.0",
+  "id": "s",
+  "result": "duplicate"
+ },
+ "submitblock_outcomes_after": {}
+}

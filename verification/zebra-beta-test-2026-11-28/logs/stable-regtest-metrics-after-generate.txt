@@ -1,0 +1,368 @@
+# TYPE sync_restart_count counter
+sync_restart_count{reason="obtain_tips_timeout",made_progress="false"} 2
+sync_restart_count{reason="obtain_tips_timeout",made_progress="true"} 2
+
+# TYPE state_finalized_cumulative_orchard_nullifiers counter
+state_finalized_cumulative_orchard_nullifiers 0
+
+# TYPE zcash_chain_verified_block_total counter
+zcash_chain_verified_block_total 9
+
+# TYPE state_finalized_block_count counter
+state_finalized_block_count 1
+
+# TYPE checkpoint_verified_block_count counter
+checkpoint_verified_block_count 1
+
+# TYPE state_finalized_cumulative_transactions counter
+state_finalized_cumulative_transactions 1
+
+# TYPE state_memory_sent_block_count counter
+state_memory_sent_block_count 9
+
+# TYPE state_finalized_cumulative_sprout_nullifiers counter
+state_finalized_cumulative_sprout_nullifiers 0
+
+# TYPE state_memory_best_committed_block_count counter
+state_memory_best_committed_block_count 8
+
+# TYPE state_checkpoint_finalized_block_count counter
+state_checkpoint_finalized_block_count 1
+
+# TYPE rpc_requests_total counter
+rpc_requests_total{method="getblocktemplate",status="success"} 37
+rpc_requests_total{method="getblockchaininfo",status="success"} 3
+rpc_requests_total{method="generate",status="success"} 8
+
+# TYPE state_requests counter
+state_requests{service="state",type="commit_checkpoint_verified_block"} 1
+state_requests{service="read_state",type="tip_pool_values"} 3
+state_requests{service="state",type="block_locator"} 5
+state_requests{service="read_state",type="best_chain_block_hash"} 1
+state_requests{service="state",type="tip"} 1
+state_requests{service="read_state",type="usage_info"} 3
+state_requests{service="read_state",type="chain_info"} 92
+state_requests{service="state",type="best_chain_block_hash"} 1
+state_requests{service="read_state",type="tip"} 153
+state_requests{service="state",type="commit_semantically_verified_block"} 8
+state_requests{service="state",type="known_block"} 10
+state_requests{service="read_state",type="block_locator"} 5
+
+# TYPE state_memory_committed_block_count counter
+state_memory_committed_block_count 8
+
+# TYPE state_finalized_cumulative_sapling_nullifiers counter
+state_finalized_cumulative_sapling_nullifiers 0
+
+# TYPE zebrad_build_info counter
+zebrad_build_info{version="7.1.0"} 1
+
+# TYPE state_full_verifier_committed_block_count counter
+state_full_verifier_committed_block_count 8
+
+# TYPE zebra_state_rocksdb_compaction_running gauge
+zebra_state_rocksdb_compaction_running 0
+
+# TYPE state_memory_committed_block_height gauge
+state_memory_committed_block_height 8
+
+# TYPE state_finalized_value_pool_sprout gauge
+state_finalized_value_pool_sprout 0
+
+# TYPE state_memory_best_chain_length gauge
+state_memory_best_chain_length 8
+
+# TYPE zcash_net_peers gauge
+zcash_net_peers{network="regtest"} 0
+
+# TYPE pool_num_unready gauge
+pool_num_unready{network="regtest"} 0
+
+# TYPE state_checkpoint_queued_max_height gauge
+state_checkpoint_queued_max_height NaN
+
+# TYPE candidate_set_disconnected gauge
+candidate_set_disconnected{network="regtest"} 0
+
+# TYPE candidate_set_pending gauge
+candidate_set_pending{network="regtest"} 0
+
+# TYPE zebra_state_rocksdb_cf_memory_size_bytes gauge
+zebra_state_rocksdb_cf_memory_size_bytes{cf="block_header_by_height"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="sapling_anchors"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="ironwood_nullifiers"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="orchard_nullifiers"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="tx_loc_by_spent_out_loc"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="sprout_note_commitment_tree"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="hash_by_height"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="orchard_note_commitment_subtree"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="balance_by_transparent_addr"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="default"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="tx_by_loc"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="height_by_hash"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="sapling_nullifiers"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="block_info"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="sapling_note_commitment_tree"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="orchard_anchors"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="sprout_nullifiers"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="tip_chain_value_pool"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="history_tree"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="orchard_note_commitment_tree"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="tx_loc_by_transparent_addr_loc"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="tx_loc_by_hash"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="ironwood_note_commitment_subtree"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="sprout_anchors"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="ironwood_note_commitment_tree"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="hash_by_tx_loc"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="utxo_by_out_loc"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="ironwood_anchors"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="utxo_loc_by_transparent_addr_loc"} 2048
+zebra_state_rocksdb_cf_memory_size_bytes{cf="sapling_note_commitment_subtree"} 2048
+
+# TYPE state_memory_queued_max_height gauge
+state_memory_queued_max_height NaN
+
+# TYPE state_finalized_value_pool_ironwood gauge
+state_finalized_value_pool_ironwood 0
+
+# TYPE zebra_state_rocksdb_total_disk_size_bytes gauge
+zebra_state_rocksdb_total_disk_size_bytes 0
+
+# TYPE sync_estimated_distance_to_tip gauge
+sync_estimated_distance_to_tip 6656548
+
+# TYPE zebra_state_rocksdb_cf_disk_size_bytes gauge
+zebra_state_rocksdb_cf_disk_size_bytes{cf="tip_chain_value_pool"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="orchard_anchors"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="sapling_note_commitment_tree"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="block_header_by_height"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="block_info"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="sprout_nullifiers"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="ironwood_note_commitment_tree"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="orchard_nullifiers"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="hash_by_tx_loc"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="sapling_nullifiers"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="ironwood_nullifiers"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="ironwood_note_commitment_subtree"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="sprout_anchors"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="sprout_note_commitment_tree"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="height_by_hash"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="history_tree"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="balance_by_transparent_addr"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="sapling_note_commitment_subtree"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="tx_loc_by_hash"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="tx_by_loc"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="ironwood_anchors"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="utxo_by_out_loc"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="default"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="utxo_loc_by_transparent_addr_loc"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="sapling_anchors"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="tx_loc_by_spent_out_loc"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="tx_loc_by_transparent_addr_loc"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="orchard_note_commitment_subtree"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="hash_by_height"} 0
+zebra_state_rocksdb_cf_disk_size_bytes{cf="orchard_note_commitment_tree"} 0
+
+# TYPE candidate_set_gossiped gauge
+candidate_set_gossiped{network="regtest"} 0
+
+# TYPE sync_downloads_in_flight gauge
+sync_downloads_in_flight 0
+
+# TYPE state_checkpoint_queued_block_count gauge
+state_checkpoint_queued_block_count 0
+
+# TYPE checkpoint_queued_continuous_height gauge
+checkpoint_queued_continuous_height 0
+
+# TYPE zcash_chain_verified_block_height gauge
+zcash_chain_verified_block_height 8
+
+# TYPE candidate_set_responded gauge
+candidate_set_responded{network="regtest"} 0
+
+# TYPE state_memory_queued_block_count gauge
+state_memory_queued_block_count 0
+
+# TYPE checkpoint_queued_slots gauge
+checkpoint_queued_slots 0
+
+# TYPE state_full_verifier_committed_block_height gauge
+state_full_verifier_committed_block_height 8
+
+# TYPE process_memory_rss_bytes gauge
+process_memory_rss_bytes 12156928
+
+# TYPE zebra_state_rocksdb_compaction_pending_bytes gauge
+zebra_state_rocksdb_compaction_pending_bytes 0
+
+# TYPE state_finalized_chain_supply_total gauge
+state_finalized_chain_supply_total 0
+
+# TYPE candidate_set_failed gauge
+candidate_set_failed{network="regtest"} 0
+
+# TYPE zebra_state_rocksdb_total_memory_size_bytes gauge
+zebra_state_rocksdb_total_memory_size_bytes 61440
+
+# TYPE checkpoint_verified_height gauge
+checkpoint_verified_height 0
+
+# TYPE mempool_rejected_transaction_ids_bytes gauge
+mempool_rejected_transaction_ids_bytes 264
+
+# TYPE process_memory_rss_fraction gauge
+process_memory_rss_fraction 0.003332944040678088
+
+# TYPE state_memory_best_committed_block_height gauge
+state_memory_best_committed_block_height 8
+
+# TYPE pool_num_ready gauge
+pool_num_ready{network="regtest"} 0
+
+# TYPE sync_downloads_oldest_age_seconds gauge
+sync_downloads_oldest_age_seconds 0
+
+# TYPE checkpoint_verified_count gauge
+checkpoint_verified_count 0
+
+# TYPE zebra_state_rocksdb_block_cache_usage_bytes gauge
+zebra_state_rocksdb_block_cache_usage_bytes 87
+
+# TYPE state_memory_sent_block_height gauge
+state_memory_sent_block_height 8
+
+# TYPE crawler_in_flight_handshakes gauge
+crawler_in_flight_handshakes{network="regtest"} 0
+
+# TYPE state_memory_sent_cache_max_height gauge
+state_memory_sent_cache_max_height 8
+
+# TYPE rpc_active_requests gauge
+rpc_active_requests 0
+
+# TYPE state_memory_sent_cache_min_height gauge
+state_memory_sent_cache_min_height 1
+
+# TYPE zcash_pool_notes_created gauge
+zcash_pool_notes_created{name="sprout"} 0
+zcash_pool_notes_created{name="ironwood"} 0
+zcash_pool_notes_created{name="orchard"} 0
+zcash_pool_notes_created{name="sapling"} 0
+
+# TYPE state_memory_sent_cache_batch_count gauge
+state_memory_sent_cache_batch_count 9
+
+# TYPE state_memory_sent_cache_block_count gauge
+state_memory_sent_cache_block_count 8
+
+# TYPE state_checkpoint_sent_block_height gauge
+state_checkpoint_sent_block_height 0
+
+# TYPE checkpoint_queued_max_height gauge
+checkpoint_queued_max_height NaN
+
+# TYPE state_checkpoint_finalized_block_height gauge
+state_checkpoint_finalized_block_height 0
+
+# TYPE sync_prospective_tips_len gauge
+sync_prospective_tips_len 0
+
+# TYPE state_memory_chain_count gauge
+state_memory_chain_count 1
+
+# TYPE zebra_state_rocksdb_live_data_size_bytes gauge
+zebra_state_rocksdb_live_data_size_bytes 0
+
+# TYPE mempool_rejected_transaction_ids gauge
+mempool_rejected_transaction_ids 8
+
+# TYPE zcash_pool_value_zatoshis gauge
+zcash_pool_value_zatoshis{name="orchard"} 0
+zcash_pool_value_zatoshis{name="ironwood"} 0
+zcash_pool_value_zatoshis{name="transparent"} 5000000000
+zcash_pool_value_zatoshis{name="sapling"} 0
+zcash_pool_value_zatoshis{name="sprout"} 0
+
+# TYPE state_finalized_value_pool_sapling gauge
+state_finalized_value_pool_sapling 0
+
+# TYPE checkpoint_processing_next_height gauge
+checkpoint_processing_next_height 0
+
+# TYPE state_finalized_block_height gauge
+state_finalized_block_height 0
+
+# TYPE state_finalized_value_pool_deferred gauge
+state_finalized_value_pool_deferred 0
+
+# TYPE state_finalized_value_pool_transparent gauge
+state_finalized_value_pool_transparent 0
+
+# TYPE candidate_set_recently_live gauge
+candidate_set_recently_live{network="regtest"} 0
+
+# TYPE state_memory_index_entries gauge
+state_memory_index_entries 24
+
+# TYPE state_finalized_value_pool_orchard gauge
+state_finalized_value_pool_orchard 0
+
+# TYPE zebra_state_rocksdb_num_files_at_level gauge
+zebra_state_rocksdb_num_files_at_level{level="3"} 0
+zebra_state_rocksdb_num_files_at_level{level="2"} 0
+zebra_state_rocksdb_num_files_at_level{level="5"} 0
+zebra_state_rocksdb_num_files_at_level{level="6"} 0
+zebra_state_rocksdb_num_files_at_level{level="4"} 0
+zebra_state_rocksdb_num_files_at_level{level="0"} 0
+zebra_state_rocksdb_num_files_at_level{level="1"} 0
+
+# TYPE state_memory_queued_min_height gauge
+state_memory_queued_min_height NaN
+
+# TYPE state_memory_best_chain_index_entries gauge
+state_memory_best_chain_index_entries 24
+
+# TYPE sync_estimated_network_tip_height gauge
+sync_estimated_network_tip_height 6656556
+
+# TYPE rpc_request_duration_seconds summary
+rpc_request_duration_seconds{method="getblockchaininfo",quantile="0"} 0
+rpc_request_duration_seconds{method="getblockchaininfo",quantile="0.5"} 0
+rpc_request_duration_seconds{method="getblockchaininfo",quantile="0.9"} 0
+rpc_request_duration_seconds{method="getblockchaininfo",quantile="0.95"} 0
+rpc_request_duration_seconds{method="getblockchaininfo",quantile="0.99"} 0
+rpc_request_duration_seconds{method="getblockchaininfo",quantile="0.999"} 0
+rpc_request_duration_seconds{method="getblockchaininfo",quantile="1"} 0
+rpc_request_duration_seconds_sum{method="getblockchaininfo"} 0.0020889619999999998
+rpc_request_duration_seconds_count{method="getblockchaininfo"} 3
+rpc_request_duration_seconds{method="getblocktemplate",quantile="0"} 0
+rpc_request_duration_seconds{method="getblocktemplate",quantile="0.5"} 0
+rpc_request_duration_seconds{method="getblocktemplate",quantile="0.9"} 0
+rpc_request_duration_seconds{method="getblocktemplate",quantile="0.95"} 0
+rpc_request_duration_seconds{method="getblocktemplate",quantile="0.99"} 0
+rpc_request_duration_seconds{method="getblocktemplate",quantile="0.999"} 0
+rpc_request_duration_seconds{method="getblocktemplate",quantile="1"} 0
+rpc_request_duration_seconds_sum{method="getblocktemplate"} 152.654525406
+rpc_request_duration_seconds_count{method="getblocktemplate"} 37
+rpc_request_duration_seconds{method="generate",quantile="0"} 0
+rpc_request_duration_seconds{method="generate",quantile="0.5"} 0
+rpc_request_duration_seconds{method="generate",quantile="0.9"} 0
+rpc_request_duration_seconds{method="generate",quantile="0.95"} 0
+rpc_request_duration_seconds{method="generate",quantile="0.99"} 0
+rpc_request_duration_seconds{method="generate",quantile="0.999"} 0
+rpc_request_duration_seconds{method="generate",quantile="1"} 0
+rpc_request_duration_seconds_sum{method="generate"} 0.7235121470000001
+rpc_request_duration_seconds_count{method="generate"} 8
+
+# TYPE zebra_state_rocksdb_batch_commit_duration_seconds summary
+zebra_state_rocksdb_batch_commit_duration_seconds{quantile="0"} 0
+zebra_state_rocksdb_batch_commit_duration_seconds{quantile="0.5"} 0
+zebra_state_rocksdb_batch_commit_duration_seconds{quantile="0.9"} 0
+zebra_state_rocksdb_batch_commit_duration_seconds{quantile="0.95"} 0
+zebra_state_rocksdb_batch_commit_duration_seconds{quantile="0.99"} 0
+zebra_state_rocksdb_batch_commit_duration_seconds{quantile="0.999"} 0
+zebra_state_rocksdb_batch_commit_duration_seconds{quantile="1"} 0
+zebra_state_rocksdb_batch_commit_duration_seconds_sum 0.000107508
+zebra_state_rocksdb_batch_commit_duration_seconds_count 1
+

@@ -1,0 +1,17 @@
+{
+ "probe_height": 13,
+ "block_hash": "038bd4df7c942e00bacf48efce5e7167e1a577ab4df2e399940faa062a047456",
+ "submitblock_outcomes_before": {
+  "rpc_submitblock_outcomes_total{outcome=\"accepted\"}": 19.0
+ },
+ "submitblock_seconds": 0.01120448112487793,
+ "submitblock_response": {
+  "jsonrpc": "2.0",
+  "id": "s",
+  "result": "duplicate"
+ },
+ "submitblock_outcomes_after": {
+  "rpc_submitblock_outcomes_total{outcome=\"duplicate\"}": 1.0,
+  "rpc_submitblock_outcomes_total{outcome=\"accepted\"}": 19.0
+ }
+}
